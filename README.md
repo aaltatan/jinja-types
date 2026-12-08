@@ -1,5 +1,7 @@
 # jinja-types
 
+![jinja-types banner](https://raw.githubusercontent.com/aaltatan/jinja-types/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/jinja-types/>**
 
 `jinja-types` is a Jinja2 extension that exposes the methods and attributes of everyday Python

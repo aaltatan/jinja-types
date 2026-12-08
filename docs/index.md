@@ -1,3 +1,7 @@
+---
+title: Typed Jinja2 filters and tests from Python type methods
+---
+
 # jinja-types
 
 `jinja-types` is a Jinja2 extension that exposes the methods and attributes of everyday Python
